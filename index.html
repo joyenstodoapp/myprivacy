@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – 360 Paper Mark</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(-45deg,#4e73df,#1cc88a,#36b9cc,#f6c23e);
+    background-size:400% 400%;
+    animation:gradient 12s ease infinite;
+    transition:0.3s;
+}
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+[data-theme="dark"] body{
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#000);
+    color:#eee;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px 80px;
+    color:white;
+}
+
+.card-box{
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.85);
+    border-radius:20px;
+    padding:40px;
+    margin-top:-40px;
+}
+
+[data-theme="dark"] .card-box{
+    background:rgba(30,30,30,0.9);
+}
+
+h2{
+    margin-top:30px;
+    color:#4e73df;
+}
+
+.toggle{
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:999;
+}
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<button class="btn btn-dark toggle" onclick="toggleMode()">🌙</button>
+
+<div class="hero">
+<h1>Privacy Policy</h1>
+<p>Effective Date: 13 February 2026</p>
+</div>
+
+<div class="container mb-5">
+<div class="card-box">
+
+<p>
+Thank you for using <strong>360 Paper Mark</strong>. Your privacy is important to us.
+This Privacy Policy explains how we handle your information.
+</p>
+
+<h2>1. Information We Collect</h2>
+<p>360 Paper Mark does NOT collect, store, or share any personal information.</p>
+<ul>
+<li>Does not require user registration</li>
+<li>Does not collect names, emails, phone numbers, or addresses</li>
+<li>Does not collect location data</li>
+<li>Does not collect device identifiers</li>
+<li>Does not use analytics or tracking technologies</li>
+</ul>
+
+<h2>2. Local Data Storage</h2>
+<p>
+360 Paper Mark may store app-related data locally on your device using secure Android storage systems.
+</p>
+<ul>
+<li>Data remains only on your device</li>
+<li>No data is transmitted to any external server</li>
+<li>Data is removed automatically if you uninstall the app</li>
+</ul>
+
+<h2>3. Notifications Permission</h2>
+<p>The app may request permission to send notifications.</p>
+<ul>
+<li>Notifications are generated locally</li>
+<li>Used only for app functionality</li>
+<li>Not used for advertising or tracking</li>
+</ul>
+<p>You can disable notifications anytime in device settings.</p>
+
+<h2>4. Third-Party Services</h2>
+<p>360 Paper Mark does not use:</p>
+<ul>
+<li>Advertising networks (AdMob, Mintegral, etc.)</li>
+<li>Firebase Analytics</li>
+<li>Social media SDKs</li>
+<li>Any third-party tracking services</li>
+</ul>
+
+<h2>5. Data Sharing</h2>
+<ul>
+<li>We do not sell user data</li>
+<li>We do not share user data with third parties</li>
+<li>We do not transfer user data outside your device</li>
+</ul>
+
+<h2>6. Children’s Privacy</h2>
+<p>
+360 Paper Mark does not knowingly collect personal information from children under 13.
+</p>
+
+<h2>7. Data Security</h2>
+<p>
+Since no personal data is collected or transmitted, all stored data remains securely on the user’s device.
+</p>
+
+<h2>8. Changes to This Privacy Policy</h2>
+<p>
+We may update this Privacy Policy if app features change.
+Updates will be reflected by revising the effective date above.
+</p>
+
+<h2>9. Contact Us</h2>
+<p>
+<strong>App Name:</strong> 360 Paper Mark<br>
+<strong>Email:</strong> 
+<a href="mailto:360logistics@gmail.com">360logistics@gmail.com</a>
+</p>
+
+<footer>
+© <span id="year"></span> 360 Paper Mark. All rights reserved.
+</footer>
+
+</div>
+</div>
+
+<script>
+function toggleMode(){
+    const html=document.documentElement;
+    const theme=html.getAttribute("data-theme")==="dark"?"light":"dark";
+    html.setAttribute("data-theme",theme);
+    localStorage.setItem("theme",theme);
+}
+
+(function(){
+    const saved=localStorage.getItem("theme");
+    if(saved) document.documentElement.setAttribute("data-theme",saved);
+})();
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
